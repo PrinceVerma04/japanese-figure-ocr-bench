@@ -1,0 +1,15 @@
+{
+ "tier": "figdocs",
+ "pages": 100,
+ "crops": 100,
+ "pages_with_crop": 100,
+ "figure_detect_recall_iou50": 1.0,
+ "sec_per_page": 0.164,
+ "labels_seen": {
+  "paragraph_title": 100,
+  "text": 704,
+  "image": 55,
+  "chart": 45,
+  "number": 2
+ }
+}
