@@ -139,7 +139,7 @@ data/own_docs/           put your own PDFs here (git-ignored)
 Requirements: Linux, an NVIDIA GPU with 16 GB or more (tested on an RTX 5080 with driver CUDA 13.2), [uv](https://github.com/astral-sh/uv), and about 70 GB of disk for weights, venvs and data.
 
 ```bash
-git clone https://github.com/<your-user>/japanese-figure-ocr-bench.git
+git clone https://github.com/PrinceVerma04/japanese-figure-ocr-bench.git
 cd japanese-figure-ocr-bench
 scripts/setup_envs.sh                       # venv-hf, venv-ndl, venv-paddle, venv-vllm (Python 3.12)
 sudo apt install fonts-noto-cjk             # Noto Sans/Serif CJK, used by the figure generators
